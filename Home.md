@@ -11,7 +11,7 @@
 ***
 [参加方法（サーバーガイドへ移動）](https://github.com/DayzRPjpn/vE-DayZEndpoint/wiki/%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89)
 ## サーバー管理者の助けが必要な時は？
-* Discordから呼びかけをして頂くか、Twitter:@dayzjpnへメッセージを飛ばしてください
+* Discordから呼びかけをして頂くか、[Twitter:@dayzjpn](https://twitter.com/dayzjpn)へメッセージを飛ばしてください
 * Twitterメッセージの対応については遅くなる場合があります。予めご了承ください。
 
 
