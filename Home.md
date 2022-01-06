@@ -9,10 +9,14 @@
 2. 他プレイヤーの拠点を襲撃する事
 上記に関係する行動についてはBANの対象としています。
 ***
-[参加方法（サーバーガイドへ移動）](https://github.com/DayzRPjpn/vE-DayZEndpoint/wiki/%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89)
+## 参加方法
+[サーバーガイドへ移動](https://github.com/DayzRPjpn/vE-DayZEndpoint/wiki/%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89)  
+## 更新履歴
+[更新履歴へ移動](https://github.com/DayzRPjpn/vE-DayZEndpoint/wiki/%E6%9B%B4%E6%96%B0%E5%B1%A5%E6%AD%B4)  
+
 ## サーバー管理者の助けが必要な時は？
 * Discordから呼びかけをして頂くか、[Twitter:@dayzjpn](https://twitter.com/dayzjpn)へメッセージを飛ばしてください
 * Twitterメッセージの対応については遅くなる場合があります。予めご了承ください。
-
+* 提案・サーバー問題報告[Googleフォームへ移動](https://forms.gle/eb7GAgytHMJeMiiD7)
 
 
