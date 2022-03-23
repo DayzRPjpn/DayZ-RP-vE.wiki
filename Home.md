@@ -15,7 +15,7 @@
 ## 更新履歴
 [更新履歴へ移動](https://github.com/DayzRPjpn/vE-DayZEndpoint/wiki/%E6%9B%B4%E6%96%B0%E5%B1%A5%E6%AD%B4)  
 
-## サーバー管理者の助けが必要な時は？
+## Help!
 * Discordから呼びかけをして頂くか、[Twitter:@dayzjpn](https://twitter.com/dayzjpn)へメッセージを飛ばしてください
 * PSNで連絡を取りたい場合**Crazy-4_you**へメッセージをお願い致します。サーバー内管理・取引アカウントです。
 * Twitterメッセージの対応については遅くなる場合があります。予めご了承ください。
