@@ -21,4 +21,6 @@
 * Twitterメッセージの対応については遅くなる場合があります。予めご了承ください。
 * 提案・サーバー問題報告[Googleフォームへ移動](https://forms.gle/eb7GAgytHMJeMiiD7)
 
+Mod関係作成 [viaNeonia](https://github.com/viaNEONIA/DayZConsumerGaming-mod)
+
 
