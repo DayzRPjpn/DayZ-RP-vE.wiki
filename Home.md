@@ -21,7 +21,7 @@
 * PSNで連絡を取りたい場合**Crazy-4_you**へメッセージをお願い致します。サーバー内管理・取引アカウントです。
 * Twitterメッセージの対応については遅くなる場合があります。予めご了承ください。
 * 提案・サーバー問題報告[Googleフォームへ移動](https://forms.gle/eb7GAgytHMJeMiiD7)
-* Discordサーバー[通貨システム等使う場合は必要](https://discord.com/invite/QY5V9KzGcn)  
+* Discordサーバー通貨システム等使う場合は必要[URL](https://discord.com/invite/QY5V9KzGcn)  
 
 Mod関係作成 [viaNeonia](https://github.com/viaNEONIA/DayZConsumerGaming-mod)
 
