@@ -1,6 +1,7 @@
 ようこそ DayZRP vE JPサーバーwikiへ
 
 このWikiではサーバーを初めて訪れる方向けのガイドとして作成されました。
+
 本サーバー(DayZRP vE JP)はvEプレイを楽しむプレイヤーの為に公開されています。
 
 [直近の更新はこちら](https://github.com/viaNEONIA/DayZConsumerGaming-mod/blob/main/RPServerchangelog.txt)
