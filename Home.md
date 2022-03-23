@@ -17,6 +17,7 @@
 
 ## サーバー管理者の助けが必要な時は？
 * Discordから呼びかけをして頂くか、[Twitter:@dayzjpn](https://twitter.com/dayzjpn)へメッセージを飛ばしてください
+* PSNで連絡を取りたい場合Crazy-4_youへメッセージをお願い致します。サーバー内の管理・フリーマーケットアカウントです。
 * Twitterメッセージの対応については遅くなる場合があります。予めご了承ください。
 * 提案・サーバー問題報告[Googleフォームへ移動](https://forms.gle/eb7GAgytHMJeMiiD7)
 
