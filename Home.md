@@ -26,7 +26,7 @@ vEプレイ・シングルプレイを主眼において作成されており、
 ## 参加方法
 [サーバーガイドへ移動](https://github.com/DayzRPjpn/vE-DayZEndpoint/wiki/%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89)  
 ## 更新履歴
-[更新履歴へ移動](https://github.com/DayzRPjpn/vE-DayZEndpoint/wiki/%E6%9B%B4%E6%96%B0%E5%B1%A5%E6%AD%B4)  
+[直近の更新](https://github.com/viaNEONIA/DayZConsumerGaming-mod/blob/main/RPServerchangelog.txt)
 
 ## Help!
 * Discordから呼びかけをして頂くか、[Twitter:@dayzjpn](https://twitter.com/dayzjpn)へメッセージを飛ばしてください
