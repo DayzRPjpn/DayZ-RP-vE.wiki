@@ -38,4 +38,4 @@ vEプレイ・シングルプレイを主眼において作成されており、
 
 Mod関係作成 [viaNeonia](https://github.com/viaNEONIA/DayZConsumerGaming-mod)
 
-![dayzrpmap](https://github.com/DayzRPjpn/DayZ-RP-vE/blob/main/map.jpg)
+
