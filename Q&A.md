@@ -45,4 +45,11 @@
 ## Q　エアドロップイベントとは？  
 　　　A,煙と共に木箱が落ちているイベントを指します。  
 
-[ホームへ戻る](https://github.com/DayzRPjpn/DayZ-RP-vE/wiki)
+[ホームへ戻る](https://github.com/DayzRPjpn/DayZ-RP-vE/wiki)  
+## Help!
+* Discordから呼びかけをして頂くか、[Twitter:@dayzjpn](https://twitter.com/dayzjpn)へメッセージを飛ばしてください
+* PSNで連絡を取りたい場合**Crazy-4_you**へメッセージをお願い致します。サーバー内管理・取引アカウントです。
+* Twitterメッセージの対応については遅くなる場合があります。予めご了承ください。
+* 提案・サーバー問題報告[Googleフォームへ移動](https://forms.gle/eb7GAgytHMJeMiiD7)
+* Discordサーバー(通貨システム等使う場合は参加必要)任意参加です  
+[URL](https://discord.com/invite/QY5V9KzGcn)  
