@@ -44,3 +44,5 @@ Q　HVTイベントとは？
   
 Q　エアドロップイベントとは？  
 　　　A,煙と共に木箱が落ちているイベントを指します。  
+
+[ホームへ戻る](https://github.com/DayzRPjpn/DayZ-RP-vE/wiki)
