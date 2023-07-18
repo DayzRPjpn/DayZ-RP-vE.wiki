@@ -28,15 +28,7 @@ vEプレイ・シングルプレイを主眼において作成されており、
 ## 更新履歴
 [直近の更新](https://github.com/viaNEONIA/DayZConsumerGaming-mod/blob/main/RPServerchangelog.txt)
 
-## Help!
-* Discordから呼びかけをして頂くか、[Twitter:@dayzjpn](https://twitter.com/dayzjpn)へメッセージを飛ばしてください
-* PSNで連絡を取りたい場合**Crazy-4_you**へメッセージをお願い致します。サーバー内管理・取引アカウントです。
-* Twitterメッセージの対応については遅くなる場合があります。予めご了承ください。
-* 野ざらしタイプの拠点でのアイテム盗難への対応は申し訳ございませんが困難です。  
-動画等あれば助かりますが、無い場合非常に困難な為ご注意下さい  
-* 提案・サーバー問題報告[Googleフォームへ移動](https://forms.gle/eb7GAgytHMJeMiiD7)
-* Discordサーバー(通貨システム等使う場合は参加必要)任意参加です  
-[URL](https://discord.com/invite/QY5V9KzGcn)  
+
 
 Mod関係作成 [viaNeonia](https://github.com/viaNEONIA/DayZConsumerGaming-mod)
 
